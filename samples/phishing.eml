@@ -1,0 +1,10 @@
+From: "PayPal Security" <support@paypa1-secure.com>
+Reply-To: "PayPal Support" <helpdesk@attacker-mail.net>
+Return-Path: <bounce@attacker-mail.net>
+To: victim@example.com
+Subject: URGENT: Verify your account now - action required
+Date: Tue, 02 Dec 2026 12:00:00 +0000
+Message-ID: <xyz999@attacker-mail.net>
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=paypa1-secure.com; dkim=fail header.d=paypa1-secure.com; dmarc=fail header.from=paypa1-secure.com
+Received: from attacker-mail.net (attacker-mail.net [203.0.113.77]) by mx.example.com with ESMTPS
+X-Mailer: CheapMailer 1.0
